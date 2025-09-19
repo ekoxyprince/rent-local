@@ -1,0 +1,130 @@
+/* marquee */
+:root {
+    /* --primary-color: #1ECB15; */
+    /* --primary-color-rgb: 120, 202, 92; */
+    --primary-color-rgb: 255, 255, 255;
+    /* --secondary-color: #179510; */
+    /* --secondary-color-rgb: 23, 149, 16; */
+    --secondary-color-rgb: 0, 79, 162;
+}
+
+.d-flex {
+    display: flex;
+    white-space: nowrap;
+  }
+  
+  .de-marquee-list {
+    display: flex;
+    align-items: top;
+    -webkit-animation: loop 40s infinite linear;
+    animation: loop 40s infinite linear;
+  }
+  
+  .de-marquee-list:not(.s2) .d-item-txt{
+    font-size: 64px;
+    line-height: 64px;
+    letter-spacing: -2px;
+    font-style: normal;
+    font-weight: 600;
+    font-family: var(--title-font);
+    color: #121212;
+  
+      background: -moz-linear-gradient(180deg, rgba(var(--primary-color-rgb), 1) 0%, rgba(var(--secondary-color-rgb), 1) 100%);
+      background: -webkit-linear-gradient(180deg, rgba(var(--primary-color-rgb), 1) 0%, rgba(var(--secondary-color-rgb), 1) 100%);
+      background: linear-gradient(180deg, rgba(var(--primary-color-rgb), 1) 0%, rgba(var(--secondary-color-rgb), 1) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+  
+    user-select: none; /* supported by Chrome and Opera */
+     -webkit-user-select: none; /* Safari */
+     -khtml-user-select: none; /* Konqueror HTML */
+     -moz-user-select: none; /* Firefox */
+     -ms-user-select: none; /* Internet Explorer/Edge */
+  }
+  
+  .de-marquee-list.s2 .d-item-txt{
+      font-size: 64px;
+      line-height: 64px;
+      letter-spacing: -2px;
+      font-style: normal;
+      font-weight: 600;
+      font-family: var(--title-font);
+      color: var(--title-font-color);
+  }
+  
+  .de-marquee-list  .d-item-display{
+    display: inline;
+  }
+  
+  .de-marquee-list .d-item-dot{
+    width: 100px;
+    max-height: 10px;
+    margin: 0 50px;
+    padding: 2px;
+    display: inline-block;
+    transform: translateY(-15px);
+    background:#333333;
+  }
+  
+  .de-marquee-list.s2 .d-item-dot{
+      background: var(--title-font-color) !important;
+      /* max-height: 5px; */
+  }
+  
+  .text-light .de-marquee-list .d-item-dot{
+      /* background: rgba(255, 255, 255, .3); */
+      background-color: whitesmoke;
+      /* background-color: white; */
+  }
+  
+  .de-marquee-list.style-2 .d-item-txt{
+      font-size: 160px;
+      background: rgba(255, 255, 255, .2);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+  }
+  
+  .de-marquee-list.style-2 .d-item-dot{
+      transform: translateY(-40px);
+      background: rgba(255, 255, 255, .2);
+  }
+  
+  .de-marquee-list.d-marquee-small .d-item-txt{
+      font-size: 36px;
+      letter-spacing: 0;
+  }
+  
+  .de-marquee-list.d-marquee-small .d-item-dot{
+      transform: translateY(-5px);
+      width: 50px;
+      max-height: 2px;
+      padding: 1px;
+      margin: 0 30px;
+  }
+  
+  @keyframes loop {
+    100% {
+      -webkit-transform: translateX(-100%);
+      transform: translateX(-100%);
+    }
+  }
+  
+  /* marquee */
+  
+.wow {
+    visibility: hidden;
+}
+@media screen and (max-width: 768px) {
+  .de-marquee-list.style-2 .d-item-txt{
+    font-size: 10px !important;
+  }
+  .de-marquee-list:not(.s2) .d-item-txt{
+    font-size: 22px;
+  }
+  .text-light .de-marquee-list .d-item-dot{
+    transform: translateY(-5px);
+    margin: 0px 20px;
+    padding: 1px 2px;
+  }
+  
+}

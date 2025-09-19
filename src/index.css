@@ -1,0 +1,786 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+@import url("https://api.fontshare.com/v2/css?f[]=general-sans@701,200,500,301,201,1,300,2,601,600,401,501,400,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap");
+@import url("https://fonts.cdnfonts.com/css/sallomae");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxanium:wght@200..800&display=swap");
+@import url("https://fonts.cdnfonts.com/css/pineapple-demo");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+a {
+  color: unset;
+  text-decoration: none;
+}
+li {
+  list-style: none;
+}
+.banner {
+}
+.cop .banner {
+  background: url(./assets/images/car-rental2.jpg);
+  background-position: top;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.flyer .banner {
+  background: url(./assets/images/rentalbanner5.jpg);
+  background-size: cover;
+  background-position: center;
+}
+.cop2 .banner {
+  background: url(./assets/images/ev1.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.cop3 .banner {
+  background: url(./assets/images/cop7.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.cop4 .banner {
+  background: url(./assets/images/music4.jpg);
+  background-size: cover;
+  background-position: top;
+  background-attachment: fixed;
+}
+.cop5 .banner {
+  background: url(./assets/images/photoshot.jpg);
+  background-size: cover;
+  background-position: top;
+  background-attachment: fixed;
+}
+.cop6 .banner {
+  background: url(./assets/images/wed8.jpg);
+  background-size: cover;
+  background-position: bottom;
+  background-attachment: fixed;
+}
+.cop7 .banner {
+  background: url(./assets/images/ev3.jpg);
+  background-size: cover;
+  background-position: bottom;
+  background-attachment: fixed;
+}
+.cop8 .banner {
+  background: url(./assets/images/ev3.jpg);
+  background-size: cover;
+  background-position: bottom;
+  background-attachment: fixed;
+}
+.cop9 .banner {
+  background: url(./assets/images/ev3.jpg);
+  background-size: cover;
+  background-position: bottom;
+  background-attachment: fixed;
+  margin-bottom: 0px;
+}
+.cop10 .banner {
+  background: url(./assets/images/cop3.jpg);
+  background-size: cover;
+  background-position: bottom;
+  background-attachment: fixed;
+  margin-bottom: 0px;
+}
+/*  */
+.imzz {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 20px;
+  grid-auto-rows: 300px;
+  grid-auto-flow: dense;
+}
+.imzz .imgs {
+  position: relative;
+  overflow: hidden;
+}
+.imzz .imgs img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+.imzz .imgs:hover img {
+  transform: scale(1.1);
+}
+.imzz .imgs:nth-child(3n -2) {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+/*  */
+.infoss {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 20px;
+}
+.infoss > div {
+  background-color: white;
+}
+@layer components {
+  .healer {
+    @apply [-moz-appearance:_textfield] [&::-webkit-inner-spin-button]:m-0 [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:m-0 [&::-webkit-outer-spin-button]:appearance-none;
+  }
+}
+
+.each-holder .texts ul i {
+  font-size: 20px;
+}
+.cop1 .zez {
+  object-position: right;
+}
+.cop2 .flyer .banner {
+  background: url(./assets/images/cop9.jpg);
+  background-size: cover;
+  background-position: center;
+}
+.cop3 .flyer .banner {
+  background: url(./assets/images/car-rental7.jpg);
+  background-size: cover;
+  background-position: center;
+}
+.cop4 .flyer .banner {
+  background: url(./assets/images/music3.jpg);
+  background-size: cover;
+  background-position: center;
+}
+.cop5 .flyer .banner {
+  background: url(./assets/images/photoshoot5.jpg);
+  background-size: cover;
+  background-position: center;
+}
+.cop6 .flyer .banner {
+  background: url(./assets/images/wed7.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.flyer .banner .overlay {
+  opacity: 90% !important;
+}
+.cop .rental-services .bts {
+  display: none;
+}
+.cop .rental-services .serv {
+  margin-bottom: 100px !important;
+}
+.cop1 .rental-services .serv .each:nth-child(1) {
+  display: none;
+}
+.cop2 .rental-services .serv .each:nth-child(2) {
+  display: none;
+}
+.cop3 .rental-services .serv .each:nth-child(5) {
+  display: none;
+}
+.cop4 .rental-services .serv .each:nth-child(3) {
+  display: none;
+}
+.cop5 .rental-services .serv .each:nth-child(4) {
+  display: none;
+}
+.cop6 .rental-services .serv .each:nth-child(6) {
+  display: none;
+}
+.car-rental-form-hold {
+  backdrop-filter: blur(28px);
+  box-sizing: 0px 20px 24px -4px #10182814;
+  background: #fffefe;
+}
+.clip-path-polygon {
+  clip-path: polygon(0% 0%, 80% 0%, 100% 20%, 100% 100%, 0% 100%);
+}
+.group.is-splitted .group-\[\.is-splitted\]\:shadow-medium {
+  background-color: #ecf9e8 !important;
+  border: 1px solid #f3f5fa !important;
+  box-shadow: none !important;
+}
+.datty .text-default-400 {
+  color: rgba(0, 0, 0, 0.705) !important;
+}
+.datty .bg-default-100 {
+  background-color: white !important;
+  border: 1px solid #0000001a;
+}
+.car-rental-form-hold {
+  backdrop-filter: blur(28px);
+  box-shadow: 0px 20px 24px -4px #10182814;
+}
+.search-form .but:hover {
+  box-shadow: 0px 8px 8px -4px #10182854;
+}
+.shop-card img {
+  transition: 0.5s ease-in-out;
+  /* border: 1px solid #00000086; */
+}
+.car-holderz {
+  /* display: flex; */
+  /* justify-content: center; */
+  /* display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-auto-rows: 120px;
+  gap: 20px; */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.car-holderz .hz img {
+  width: 42px;
+}
+.car-holderz .hz:nth-child(1) img {
+  width: 54px;
+}
+.car-holderz .hz:nth-child(2) img {
+  width: 89px;
+}
+.car-holderz .hz:nth-child(3) img {
+  width: 40px;
+}
+.car-holderz .hz:nth-child(6) img {
+  width: 50px;
+}
+.car-holderz .hz:nth-child(7) img {
+  width: 96px;
+  mix-blend-mode: Luminosity;
+}
+.car-holderz .hz:nth-child(10) img {
+  width: 70px;
+}
+.car-holderz .hz:nth-child(11) img {
+  width: 92px;
+}
+.car-holderz .hz:nth-child(12) img {
+  width: 101px;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE/Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+.serv {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  text-align: center;
+  gap: 10px;
+  justify-content: center !important;
+  align-items: center;
+}
+#navigation {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 100;
+}
+#navigation.hidden {
+  top: -60px;
+}
+.navvy a.active {
+  color: #f3ea0c;
+}
+#zee a.active {
+  color: #409d27;
+}
+.memmy {
+  border: 1px solid #e9eaf0;
+  box-shadow: 0px 6px 16px 0px #0000000f;
+  border-radius: 5px;
+}
+.breadcrumbs > ul > li + *:before,
+.breadcrumbs > ol > li + *:before {
+  border-top: 1px solid white !important;
+  border-right: 1px solid white !important;
+}
+.car-rental {
+  background-color: white;
+}
+.gallery-container > div {
+  flex: 0 0 auto;
+  perspective: 1000px;
+  border: 5px solid #f4f4f4;
+  border-radius: 20px;
+  overflow: hidden !important;
+}
+.gallery-container > div img {
+  border-radius: 2px;
+}
+.gallery-container > div:nth-child(1) {
+  transform: perspective(1000px) rotateY(-25deg);
+}
+.gallery-container > div:nth-child(2) {
+  transform: perspective(1000px) rotateY(30deg);
+}
+.gallery-container > div:nth-child(3) {
+  transform: perspective(1000px) rotateY(25deg);
+}
+.gallery-container > div:nth-child(5) {
+  transform: perspective(1000px) rotateY(-25deg);
+}
+.gallery-container > div:nth-child(6) {
+  transform: perspective(1000px) rotateY(-30deg);
+}
+.gallery-container > div:nth-child(7) {
+  transform: perspective(1000px) rotateY(25deg);
+}
+.cardy {
+  backdrop-filter: blur(25.19999885559082px);
+  box-shadow: 0px 7.2px 7.2px -3.6px #10182808;
+  box-shadow: 0px 18px 21.6px -3.6px #10182814;
+  border-radius: 14px;
+  background: #fffefe;
+}
+.cardy:nth-child(2) {
+  rotate: -3deg;
+}
+.cardy:nth-child(4) {
+  rotate: -3deg;
+}
+.retired-cars {
+  background-color: #edf1f7;
+}
+.toper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background: linear-gradient(1turn, #f1f6fd 30%, #edf1f7);
+  box-shadow: 3px 3px 9px rgba(164, 164, 186, 0.2);
+  border: 1px solid #fff;
+  position: relative;
+}
+.rental-car {
+  position: relative;
+  margin-top: 20px;
+  padding: 10px;
+  background: white;
+  border: 1.24px solid #409d27 !important;
+}
+.zezz {
+  position: relative;
+  margin-top: 20px;
+  padding: 10px;
+  background: white;
+  border: 1.24px solid #f3ea0c !important;
+}
+.serv .each {
+  background-image: linear-gradient(
+      45deg,
+      rgba(0, 0, 0, 0.3),
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.3)
+    ),
+    url(./assets/images/cop.jpg);
+  background-position: center;
+  background-size: cover;
+  border-radius: 5px;
+}
+.serv .each:nth-child(2) {
+  background-image: linear-gradient(
+      45deg,
+      rgba(0, 0, 0, 0.44),
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.3)
+    ),
+    url(./assets/images/event3.jpg);
+  background-position: 0px -220px;
+}
+.serv .each:nth-child(3) {
+  background-image: linear-gradient(
+      45deg,
+      rgba(0, 0, 0, 0.3),
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.3)
+    ),
+    url(./assets/images/music5.jpg);
+}
+.serv .each:nth-child(4) {
+  background-image: linear-gradient(
+      45deg,
+      rgba(0, 0, 0, 0.3),
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.3)
+    ),
+    url(./assets/images/photoshot.jpg);
+  background-position: 0px -10px;
+}
+.serv .each:nth-child(5) {
+  background-image: linear-gradient(
+      45deg,
+      rgba(0, 0, 0, 0.3),
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.3)
+    ),
+    url(./assets/images/drive.jpg);
+}
+.serv .each:nth-child(6) {
+  background-image: linear-gradient(
+      45deg,
+      rgba(0, 0, 0, 0.3),
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.3)
+    ),
+    url(./assets/images/wed3.jpg);
+}
+.serv .each img {
+  filter: brightness(800%);
+}
+
+.car-holderz img {
+  width: 60px;
+  /* aspect-ratio: 1/1; */
+}
+.shop-card:hover {
+  box-shadow: 0px 8px 24px 0px #10182814;
+}
+.fleet {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  column-gap: 20px;
+}
+.holdZ {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.rental-hold {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(370px, 1fr));
+  column-gap: 20px;
+}
+.box {
+  background-color: #004fa2;
+}
+.com {
+  aspect-ratio: 4/4;
+  width: 300px;
+}
+.carousel .thumb.selected,
+.carousel .thumb:hover {
+  border: 3px solid #409d27 !important;
+}
+.carousel .thumbs-wrapper {
+  margin: 10px 0px;
+  overflow: hidden;
+}
+.carousel .thumb {
+  height: 116px;
+}
+.carousel .slide {
+  max-height: 600px;
+  width: 60%;
+}
+.carousel .slide > div {
+  height: 100%;
+  width: 100%;
+}
+.carousel.carousel-slider {
+  height: 100%;
+  background-color: #004fa2;
+}
+
+.blo {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(10px, 1fr));
+  gap: 20px;
+}
+/* Bounce To Right */
+.hvr-bounce-to-right {
+  /* display: inline-block; */
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  position: relative;
+  -webkit-transition-property: color;
+  transition-property: color;
+  -webkit-transition-duration: 0.5s;
+  transition-duration: 0.5s;
+}
+.hvr-bounce-to-right:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #004fa2;
+  -webkit-transform: scaleX(0);
+  transform: scaleX(0);
+  -webkit-transform-origin: 0 50%;
+  transform-origin: 0 50%;
+  -webkit-transition-property: transform;
+  transition-property: transform;
+  -webkit-transition-duration: 0.5s;
+  transition-duration: 0.5s;
+  -webkit-transition-timing-function: ease-out;
+  transition-timing-function: ease-out;
+}
+.hvr-bounce-to-right:hover,
+.hvr-bounce-to-right:focus,
+.hvr-bounce-to-right:active {
+  color: white;
+}
+.hvr-bounce-to-right:hover:before,
+.hvr-bounce-to-right:focus:before,
+.hvr-bounce-to-right:active:before {
+  -webkit-transform: scaleX(1);
+  transform: scaleX(1);
+  -webkit-transition-timing-function: cubic-bezier(0.52, 1.64, 0.37, 0.66);
+  transition-timing-function: cubic-bezier(0.52, 1.64, 0.37, 0.66);
+}
+.hvr-float-shadow {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  position: relative;
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-property: transform;
+  transition-property: transform;
+}
+.hvr-float-shadow:before {
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
+  content: "";
+  top: 100%;
+  left: 5%;
+  height: 10px;
+  width: 90%;
+  opacity: 0;
+  background: -webkit-radial-gradient(
+    center,
+    ellipse,
+    rgba(0, 0, 0, 0.35) 0%,
+    rgba(0, 0, 0, 0) 80%
+  );
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0.35) 0%,
+    rgba(0, 0, 0, 0) 80%
+  );
+  /* W3C */
+  -webkit-transition-duration: 0.3s;
+  transition-duration: 0.3s;
+  -webkit-transition-property: transform, opacity;
+  transition-property: transform, opacity;
+}
+.hvr-float-shadow:hover,
+.hvr-float-shadow:focus,
+.hvr-float-shadow:active {
+  -webkit-transform: translateY(-5px);
+  transform: translateY(-5px);
+  /* move the element up by 5px */
+}
+.hvr-float-shadow:hover:before,
+.hvr-float-shadow:focus:before,
+.hvr-float-shadow:active:before {
+  opacity: 1;
+  -webkit-transform: translateY(5px);
+  transform: translateY(5px);
+  /* move the element down by 5px (it will stay in place because it's attached to the element that also moves up 5px) */
+}
+.faq .faq-hold > div {
+  gap: 20px !important;
+  /* background: ; */
+}
+.ziddy {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+.footer .link {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+.headerz .swiper-pagination {
+  right: 100px !important;
+}
+
+.swiper-vertical > .swiper-pagination-bullets .swiper-pagination-bullet,
+.swiper-pagination-vertical.swiper-pagination-bullets
+  .swiper-pagination-bullet {
+  margin: var(--swiper-pagination-bullet-vertical-gap, 40px) 0;
+  display: block;
+}
+.swiper-pagination-bullet-active {
+  background-color: #f3ea0c !important;
+  border-color: transparent !important;
+}
+.swiper-pagination-bullet {
+  border: 1.5px solid #ffffff;
+  background-color: transparent;
+  width: 8px;
+  height: 8px;
+  opacity: 1;
+  position: relative !important;
+  z-index: 30 !important;
+}
+@media screen and (min-width: 1440px) {
+  .fleet {
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  }
+  .car-holderz {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+  .rental-hold {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  }
+}
+@media screen and (max-width: 1025px) {
+  .blo {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  }
+  .blo .caa {
+    grid-column: unset;
+  }
+  .footer {
+    display: flex !important;
+    flex-wrap: wrap;
+    column-gap: 30px;
+    grid-auto-flow: unset !important;
+  }
+}
+@media screen and (max-width: 768px) {
+  .footer aside {
+    width: 100%;
+  }
+  .com {
+    width: 30px;
+    aspect-ratio: unset;
+  }
+  .imzz {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 20px;
+    grid-auto-rows: 300px;
+    grid-auto-flow: dense;
+  }
+  .ziddy {
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  }
+  .imzz .imgs:nth-child(3n -2) {
+    grid-column: unset;
+    grid-row: unset;
+  }
+  .thumbs-wrapper {
+    margin: 5px 0px !important;
+    gap: 20px !important;
+  }
+  .thumbs {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr 1fr 1fr; /* 4 equal columns */
+    gap: 0px;
+    margin: 0 !important;
+  }
+  .carousel .thumb {
+    width: auto !important;
+    margin: 0px !important;
+    padding: 0px !important;
+    height: 89px !important;
+  }
+}
+@media screen and (max-width: 480px) {
+  .car-holderz {
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    /* grid-auto-rows: 120px; */
+    gap: 20px;
+  }
+  .car-holderz .hz img {
+    width: 35px;
+  }
+  .car-holderz .hz:nth-child(1) img {
+    width: 45px;
+  }
+  .car-holderz .hz:nth-child(2) img {
+    width: 74px;
+  }
+  .car-holderz .hz:nth-child(3) img {
+    width: 33px;
+  }
+  .car-holderz .hz:nth-child(6) img {
+    width: 41px;
+  }
+  .car-holderz .hz:nth-child(7) img {
+    width: 80px;
+    mix-blend-mode: Luminosity !important;
+  }
+  .car-holderz .hz:nth-child(10) img {
+    width: 58px;
+  }
+  .car-holderz .hz:nth-child(11) img {
+    width: 76px;
+  }
+  .car-holderz .hz:nth-child(12) img {
+    width: 84px;
+  }
+  .car-holderz {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+  .fleet {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    -moz-column-gap: 20px;
+    column-gap: 20px;
+  }
+  .car-holderz img {
+    width: 45px;
+    /* aspect-ratio: unset; */
+  }
+  .serv {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    text-align: center;
+  }
+  .blo {
+    grid-template-columns: 1fr;
+  }
+  .search-form span {
+    font-size: 14px;
+  }
+  .each-holder .left {
+    gap: 10px;
+  }
+  .each-holder .texts h2 {
+    text-align: center;
+  }
+  .each-holder .texts {
+    padding-bottom: 0px;
+  }
+  .each-holder .texts ul i {
+    font-size: 17px;
+  }
+  .ziddy {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}
+@media screen and (max-width: 400px) {
+  .serv {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    text-align: center;
+  }
+}
+@media screen and (max-width: 290px) {
+  .fleet .top {
+    min-height: 100px;
+  }
+  .car-holderz {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .ziddy {
+    grid-template-columns: 1fr;
+  }
+}
